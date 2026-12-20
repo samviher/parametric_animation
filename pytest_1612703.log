@@ -1,0 +1,19 @@
+
+Currently Loaded Modules:
+  1) python/3.13.2
+
+ 
+
+============================= test session starts ==============================
+platform linux -- Python 3.13.2, pytest-9.2.0, pluggy-1.7.0 -- /home/samviher/curve_env/bin/python
+cachedir: .pytest_cache
+rootdir: /home/samviher/parametric_animation
+collecting ... collected 5 items
+
+test_simulation.py::test_array_dimensions PASSED                         [ 20%]
+test_simulation.py::test_parameter_values PASSED                         [ 40%]
+test_simulation.py::test_initial_curve PASSED                            [ 60%]
+test_simulation.py::test_coordinate_bounds PASSED                        [ 80%]
+test_simulation.py::test_save_frame PASSED                               [100%]
+
+============================== 5 passed in 0.42s ===============================

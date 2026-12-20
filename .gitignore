@@ -1,0 +1,23 @@
+# Python cache files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+curve_env/
+venv/
+.venv/
+env/
+
+# Generated simulation data
+frames/
+test_frames/
+*.npz
+*.npy
+
+# Generated animations
+*.mp4
+*.gif
+
+# Operating system files
+.DS_Store

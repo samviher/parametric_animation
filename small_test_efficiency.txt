@@ -1,0 +1,16 @@
+Job ID: 1613854
+Cluster: greatlakes
+User/Group: samviher/samviher
+State: COMPLETED (exit code 0)
+Nodes: 1
+Cores per node: 4
+CPU Utilized: 00:00:12
+CPU Efficiency: 33.33% of 00:00:36 core-walltime
+Job Wall-clock time: 00:00:09
+Memory Utilized: 479.57 MB
+Memory Efficiency: 23.42% of 2.00 GB (2.00 GB/node)
+JobID             State    Elapsed  AllocCPUS     MaxRSS     ReqMem 
+------------ ---------- ---------- ---------- ---------- ---------- 
+1613854       COMPLETED   00:00:09          4                    2G 
+1613854.bat+  COMPLETED   00:00:09          4    491076K            
+1613854.ext+  COMPLETED   00:00:09          4                       

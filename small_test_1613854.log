@@ -1,0 +1,17 @@
+Starting small simulation
+Number of workers: 4
+Number of frames: 100
+Points per frame: 500
+Total runtime: 0.221573 seconds
+Saved 100 frames to test_frames/
+
+real	0m0.466s
+user	0m0.170s
+sys	0m0.063s
+Starting small animation
+Animation successfully saved!
+
+real	0m8.660s
+user	0m9.048s
+sys	0m2.593s
+Small test completed successfully

@@ -1,0 +1,30 @@
+Job ID: 1610499
+Cluster: greatlakes
+User/Group: samviher/samviher
+State: COMPLETED (exit code 0)
+Nodes: 1
+Cores per node: 8
+CPU Utilized: 00:00:05
+CPU Efficiency: 12.50% of 00:00:40 core-walltime
+Job Wall-clock time: 00:00:05
+Memory Utilized: 234.85 MB
+Memory Efficiency: 5.73% of 4.00 GB (4.00 GB/node)
+Job ID: 1610796
+Cluster: greatlakes
+User/Group: samviher/samviher
+State: COMPLETED (exit code 0)
+Nodes: 1
+Cores per node: 4
+CPU Utilized: 00:03:27
+CPU Efficiency: 34.27% of 00:10:04 core-walltime
+Job Wall-clock time: 00:02:31
+Memory Utilized: 694.12 MB
+Memory Efficiency: 16.95% of 4.00 GB (4.00 GB/node)
+JobID             State    Elapsed  AllocCPUS     MaxRSS     ReqMem 
+------------ ---------- ---------- ---------- ---------- ---------- 
+1610499       COMPLETED   00:00:05          8                    4G 
+1610499.bat+  COMPLETED   00:00:05          8    240484K            
+1610499.ext+  COMPLETED   00:00:05          8                       
+1610796       COMPLETED   00:02:31          4                    4G 
+1610796.bat+  COMPLETED   00:02:31          4    710776K            
+1610796.ext+  COMPLETED   00:02:31          4                       
